@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Elan GT6 — Lanzamiento 12 Diciembre 2025</title>
+  <meta name="description" content="Elan GT6 Modelo 2025 — Lanzamiento 12/12/2025. Presentación oficial y ficha técnica." />
+  <style>
+    :root{
+      --accent:#f2b705; /* amarillo cálido */
+      --dark:#071422;
+      --muted:rgba(255,255,255,0.85);
+      --glass: rgba(255,255,255,0.06);
+      --max-width:1100px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#031021 0%, #052033 100%);color:#fff;line-height:1.4}
+
+    .container{max-width:var(--max-width);margin:0 auto;padding:28px}
+
+    /* HERO */
+    .hero{
+      position:relative;overflow:hidden;border-radius:12px;min-height:68vh;display:grid;grid-template-columns:1fr;align-items:center;
+      background-color:#000;
+      box-shadow:0 10px 40px rgba(2,6,23,0.6);
+    }
+    .hero .bg{
+      position:absolute;inset:0;background-size:cover;background-position:center center;filter:brightness(0.65) saturate(1.05);
+      transform-origin:center;transition:transform .6s ease;
+    }
+    .hero:hover .bg{transform:scale(1.03)}
+    .hero::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,8,20,0.0) 0%, rgba(2,8,20,0.45) 55%, rgba(2,8,20,0.75) 100%)}
+
+    .hero-inner{position:relative;z-index:2;padding:48px;display:flex;flex-direction:column;gap:18px;align-items:flex-start}
+
+    .kicker{background:var(--glass);backdrop-filter:blur(4px);padding:6px 12px;border-radius:999px;color:var(--muted);font-weight:600;font-size:13px}
+
+    h1{font-size:clamp(32px,6vw,64px);margin:0;line-height:1.02;letter-spacing:-1px;text-transform:uppercase;color:var(--accent);text-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    .subtitle{font-size:clamp(16px,2.4vw,20px);color:rgba(255,255,255,0.95);margin:0}
+
+    .release{display:inline-block;padding:10px 16px;border-radius:10px;background:rgba(0,0,0,0.45);font-weight:700;color:var(--accent);box-shadow:0 8px 30px rgba(242,183,5,0.12)}
+
+    .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer}
+    .btn-primary{background:linear-gradient(90deg,var(--accent),#ffcb5a);color:#07202a}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.12);color:var(--muted)}
+
+    /* info card */
+    .info{display:grid;grid-template-columns:1fr 360px;gap:20px;padding:26px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-top-left-radius:12px;border-top-right-radius:12px}
+    .specs{padding:10px}
+    .specs h3{margin:0 0 8px 0}
+    .spec-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+    .spec{background:rgba(255,255,255,0.03);padding:12px;border-radius:8px}
+    .spec strong{display:block;font-size:14px}
+
+    .right-card{background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(255,255,255,0.02));padding:18px;border-radius:10px}
+    .price{font-size:22px;font-weight:800;color:var(--accent);}
+    .contact{margin-top:10px}
+
+    footer{margin-top:18px;color:rgba(255,255,255,0.6);font-size:14px;padding:18px 0}
+
+    /* responsive */
+    @media (max-width:900px){
+      .info{grid-template-columns:1fr}
+      .hero-inner{padding:22px}
+      .right-card{order:2}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <section class="hero" aria-label="Elan GT6 - Hero">
+      <!-- Replace the URL below with your final image path: images/elant_gt6_promo.jpg -->
+      <div class="bg" style="background-image:url('images/elant_gt6_promo.jpg')"></div>
+      <div class="hero-inner">
+        <div class="kicker">Lanzamiento exclusivo</div>
+        <h1>NEW ELAN GT6</h1>
+        <p class="subtitle">Modelo 2025 — diseño, rendimiento y lujo en cada milla</p>
+        <div class="release">Sale el 12 Diciembre 2025</div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#contact">Solicitar presupuesto</a>
+          <a class="btn btn-ghost" href="#ficha">Ver ficha técnica</a>
+        </div>
+      </div>
+
+      <!-- info area at bottom of hero -->
+      <div style="position:absolute;left:0;right:0;bottom:0;padding:18px;z-index:2">
+        <div class="info">
+          <div class="specs">
+            <h3>Especificaciones destacadas</h3>
+            <div class="spec-list">
+              <div class="spec"><strong>Eslora</strong> 49 pies</div>
+              <div class="spec"><strong>Motor</strong> Diésel auxiliar / Híbrido opcional</div>
+              <div class="spec"><strong>Capacidad</strong> 6-8 personas</div>
+              <div class="spec"><strong>Navegación</strong> Sistema integrado multi‑pantalla</div>
+            </div>
+            <p style="margin-top:10px;color:rgba(255,255,255,0.8)">Unidad nueva, directamente de fábrica. Configuraciones y extras bajo pedido.</p>
+          </div>
+
+          <div class="right-card">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div class="price">Precio: consultar</div>
+                <div style="font-size:13px;color:rgba(255,255,255,0.7)">Financiación y packs disponibles</div>
+              </div>
+            </div>
+
+            <div id="contact" class="contact">
+              <p style="margin:10px 0 6px 0">Contacto del fabricante:</p>
+              <p style="margin:0 0 6px 0;font-weight:700">Tel: 600 123 456</p>
+              <p style="margin:0 0 6px 0;font-weight:700">Email: info@tumarca-marine.example</p>
+              <p style="margin-top:10px;color:rgba(255,255,255,0.7);font-size:13px">Descarga recursos: <a href="#" style="color:var(--accent);text-decoration:none">Pack imágenes & PDF</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ficha" style="margin-top:20px;padding:18px;background:transparent;border-radius:8px">
+      <div style="max-width:900px">
+        <h2 style="margin-top:0">Ficha técnica (resumen)</h2>
+        <ul>
+          <li>Eslora total: 49 pies</li>
+          <li>Material casco: Composite avanzado</li>
+          <li>Cabina: distribución 3 camarotes + 2 baños (configurable)</li>
+          <li>Sistema eléctrico: gestión inteligente con baterías de servicio</li>
+          <li>Opciones: versión de regata, pack confort interior, propulsión híbrida</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      <div style="max-width:var(--max-width);margin:0 auto">Diseñado para transmitir. Sustituye <code>images/elant_gt6_promo.jpg</code> por la imagen final generada y sube todo a GitHub. Para GitHub Pages: guarda este archivo como <strong>index.html</strong> en la rama <em>main</em> o <em>gh-pages</em>.</div>
+    </footer>
+  </div>
+
+  <!-- small JS: smooth scroll -->
+  <script>
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();const t=document.querySelector(a.getAttribute('href'));
+        if(t) t.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
